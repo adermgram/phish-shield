@@ -1,0 +1,31 @@
+From: "PayPal Security" <security@paypa1-update.xyz>
+To: victim@example.com
+Subject: URGENT: Your PayPal Account Has Been Suspended!
+Date: Mon, 10 Feb 2025 08:23:01 -0500
+Reply-To: collect@fraudster-domain.top
+Content-Type: text/html; charset="UTF-8"
+
+<html>
+<body>
+<p>Dear Customer,</p>
+<p>We have detected UNUSUAL ACTIVITY on your PayPal account. 
+Your account has been temporarily suspended. You must verify your identity immediately 
+or your account will be permanently closed within 24 hours.</p>
+
+<p>Click here to verify your account now:</p>
+<a href="http://192.168.1.45/paypal/login.php">https://www.paypal.com/verify</a>
+
+<p>You will need to provide:
+- Your full name
+- Password
+- Credit card number
+- Social Security Number (SSN)
+</p>
+
+<p>Act now — this offer expires in 24 hours!</p>
+
+<p>Download our secure tool: <a href="http://update-tool.xyz/paypal-verify.exe">paypal-verify.exe</a></p>
+
+<p>Thank you for being a valued PayPal customer.</p>
+</body>
+</html>
